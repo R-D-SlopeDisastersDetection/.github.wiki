@@ -6,7 +6,7 @@ Members:
 
 @Ttttttzz:曹栩滔
 
-@Yang Zijie:杨子杰
+@jiduowang:杨子杰
 
 @LXZBXL: 林子行
 
