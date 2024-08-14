@@ -19,6 +19,4 @@ Members:
 @hgwoops:温洪刚
 
 @xzq13590225037: 熊子谦
-![image](https://github.com/user-attachments/assets/848b323e-68d7-4b78-9642-e6cb96bfa0f4)
 
-![image](https://github.com/user-attachments/assets/6fd18cda-34f6-453a-a4d2-902ce0a93fb5)
